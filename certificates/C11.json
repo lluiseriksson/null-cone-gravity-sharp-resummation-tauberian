@@ -1,0 +1,411 @@
+{
+  "cert_id": "C11",
+  "data": {
+    "count": 20,
+    "samples": [
+      {
+        "Lambda": [
+          1,
+          1
+        ],
+        "delta_hi_dec": "0.145342641077",
+        "geom_factor": [
+          4,
+          1
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.311809765471",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          1,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          2,
+          1
+        ],
+        "delta_hi_dec": "0.011024538244",
+        "geom_factor": [
+          4,
+          1
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.022170616931",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          1,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          3,
+          1
+        ],
+        "delta_hi_dec": "0.000681911471",
+        "geom_factor": [
+          4,
+          1
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.001364287946",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          1,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          5,
+          1
+        ],
+        "delta_hi_dec": "0.000002040948",
+        "geom_factor": [
+          4,
+          1
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.000004081900",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          1,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          10,
+          1
+        ],
+        "delta_hi_dec": "0.000000000000",
+        "geom_factor": [
+          4,
+          1
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.000000000001",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          1,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          1,
+          1
+        ],
+        "delta_hi_dec": "0.163510471212",
+        "geom_factor": [
+          9,
+          2
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.353756616621",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          2,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          2,
+          1
+        ],
+        "delta_hi_dec": "0.012402605524",
+        "geom_factor": [
+          9,
+          2
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.024959035673",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          2,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          3,
+          1
+        ],
+        "delta_hi_dec": "0.000767150405",
+        "geom_factor": [
+          9,
+          2
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.001534889330",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          2,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          5,
+          1
+        ],
+        "delta_hi_dec": "0.000002296066",
+        "geom_factor": [
+          9,
+          2
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.000004592138",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          2,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          10,
+          1
+        ],
+        "delta_hi_dec": "0.000000000000",
+        "geom_factor": [
+          9,
+          2
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.000000000001",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          2,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          1,
+          1
+        ],
+        "delta_hi_dec": "0.261616753940",
+        "geom_factor": [
+          36,
+          5
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.591676833822",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          5,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          2,
+          1
+        ],
+        "delta_hi_dec": "0.019844168839",
+        "geom_factor": [
+          36,
+          5
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.040082128715",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          5,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          3,
+          1
+        ],
+        "delta_hi_dec": "0.001227440648",
+        "geom_factor": [
+          36,
+          5
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.002456387908",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          5,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          5,
+          1
+        ],
+        "delta_hi_dec": "0.000003673706",
+        "geom_factor": [
+          36,
+          5
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.000007347427",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          5,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          10,
+          1
+        ],
+        "delta_hi_dec": "0.000000000001",
+        "geom_factor": [
+          36,
+          5
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.000000000002",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          5,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          1,
+          1
+        ],
+        "delta_hi_dec": "0.439661489260",
+        "geom_factor": [
+          121,
+          10
+        ],
+        "raychaudhuri_rel_err_hi_dec": "1.072625203660",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          10,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          2,
+          1
+        ],
+        "delta_hi_dec": "0.033349228188",
+        "geom_factor": [
+          121,
+          10
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.067810627398",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          10,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          3,
+          1
+        ],
+        "delta_hi_dec": "0.002062782201",
+        "geom_factor": [
+          121,
+          10
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.004129819473",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          10,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          5,
+          1
+        ],
+        "delta_hi_dec": "0.000006173868",
+        "geom_factor": [
+          121,
+          10
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.000012347774",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          10,
+          1
+        ]
+      },
+      {
+        "Lambda": [
+          10,
+          1
+        ],
+        "delta_hi_dec": "0.000000000001",
+        "geom_factor": [
+          121,
+          10
+        ],
+        "raychaudhuri_rel_err_hi_dec": "0.000000000003",
+        "uL": [
+          1,
+          1
+        ],
+        "uR": [
+          10,
+          1
+        ]
+      }
+    ]
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "9bc0e631402d48b8b28a9ba1f2af99548a127ae3436dc680fdb401a87a9acfb7",
+  "title": "Two-sided shear correlator exact exponential UV-cutoff error bounds (Eq. 5.76)"
+}

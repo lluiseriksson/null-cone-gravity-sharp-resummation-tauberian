@@ -1,0 +1,20 @@
+{
+  "cert_id": "C02",
+  "data": {
+    "e_hi": "2.71828182845905",
+    "e_lo": "2.71828182845904",
+    "gamma_E_hi": "0.577215666",
+    "gamma_E_lo": "0.577215664",
+    "ln2_hi": "0.69314718055995",
+    "ln2_lo": "0.69314718055994",
+    "neff_ratio_hi": "0.763102556",
+    "neff_ratio_lo": "0.763102555",
+    "pi5_hi": "306.01968479",
+    "pi5_lo": "306.01968478",
+    "pi_hi": "3.14159265358980",
+    "pi_lo": "3.14159265358979"
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "8fd09f7a174648cd90a6790cf9bf0928a007bf5dc2249797e1afcad43035cb9f",
+  "title": "Certified exact rational brackets for pi, ln2, e, gamma_E, sqrt5, and N_eff(s)/s"
+}

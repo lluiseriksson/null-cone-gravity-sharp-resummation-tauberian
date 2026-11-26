@@ -1,0 +1,77 @@
+{
+  "cert_id": "C03",
+  "data": {
+    "cusps": [
+      {
+        "ReA_at_sm_hi": "8.11742425",
+        "ReA_at_sm_lo": "8.11742425",
+        "deriv_jump_neg_mag_hi": "306.019684",
+        "deriv_jump_neg_mag_lo": "306.019684",
+        "m": 1
+      },
+      {
+        "ReA_at_sm_hi": "32.46969701",
+        "ReA_at_sm_lo": "32.46969701",
+        "deriv_jump_neg_mag_hi": "4896.314956",
+        "deriv_jump_neg_mag_lo": "4896.314956",
+        "m": 2
+      },
+      {
+        "ReA_at_sm_hi": "73.05681827",
+        "ReA_at_sm_lo": "73.05681827",
+        "deriv_jump_neg_mag_hi": "24787.594467",
+        "deriv_jump_neg_mag_lo": "24787.594467",
+        "m": 3
+      },
+      {
+        "ReA_at_sm_hi": "129.87878804",
+        "ReA_at_sm_lo": "129.87878804",
+        "deriv_jump_neg_mag_hi": "78341.039305",
+        "deriv_jump_neg_mag_lo": "78341.039305",
+        "m": 4
+      },
+      {
+        "ReA_at_sm_hi": "202.93560632",
+        "ReA_at_sm_lo": "202.93560632",
+        "deriv_jump_neg_mag_hi": "191262.302990",
+        "deriv_jump_neg_mag_lo": "191262.302990",
+        "m": 5
+      }
+    ],
+    "macro_samples": [
+      {
+        "ReA_hi": "-0.248329293371",
+        "ReA_lo": "-0.248329293371",
+        "s": 1
+      },
+      {
+        "ReA_hi": "0.040517217506",
+        "ReA_lo": "0.040517217506",
+        "s": 2
+      },
+      {
+        "ReA_hi": "0.021132310722",
+        "ReA_lo": "0.021132310722",
+        "s": 5
+      },
+      {
+        "ReA_hi": "0.006703874007",
+        "ReA_lo": "0.006703874007",
+        "s": 10
+      },
+      {
+        "ReA_hi": "0.000080680907",
+        "ReA_lo": "0.000080680907",
+        "s": 100
+      }
+    ],
+    "min_u_exact": 1,
+    "zero_u_bracket": [
+      "2/5",
+      "1/2"
+    ]
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "fef34582b2f0a6fa193e0121937e0c7a9c21923902153515293d8841518c9abd",
+  "title": "Exact real-part higher-loop collapse (s >= 1/pi) and periodic Planckian cusps"
+}

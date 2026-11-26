@@ -1,0 +1,16 @@
+{
+  "cert_id": "C15",
+  "data": {
+    "s_cusp1_hi": "0.3183098861",
+    "s_cusp1_lo": "0.3183098861",
+    "s_min_hi": "0.6366197723",
+    "s_min_lo": "0.6366197723",
+    "s_zero1_hi": "1.5062585539",
+    "s_zero1_lo": "1.5062585539",
+    "s_zero2_hi": "0.4036007631",
+    "s_zero2_lo": "0.4036007631"
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "3dafad00cc5073c9d3c11e89faf8e81e389435ab7e84ccaf9fbf0fb5195698f0",
+  "title": "Exact crossover scales of Re A(s): first cusp, minimum, and exact zeros"
+}

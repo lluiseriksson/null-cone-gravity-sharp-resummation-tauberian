@@ -1,0 +1,38 @@
+{
+  "cert_id": "C13",
+  "data": {
+    "all_strictly_positive": true,
+    "models": [
+      {
+        "Pr_quarter_to_half_hi": "0.11907407",
+        "Pr_quarter_to_half_lo": "0.11907407",
+        "alpha_over_2": [
+          257,
+          90
+        ],
+        "model": "pure_gravity"
+      },
+      {
+        "Pr_quarter_to_half_hi": "0.12939130",
+        "Pr_quarter_to_half_lo": "0.12939130",
+        "alpha_over_2": [
+          122,
+          45
+        ],
+        "model": "einstein_maxwell"
+      },
+      {
+        "Pr_quarter_to_half_hi": "0.18389084",
+        "Pr_quarter_to_half_lo": "0.18389084",
+        "alpha_over_2": [
+          49,
+          24
+        ],
+        "model": "standard_model"
+      }
+    ]
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "35d0a31ca92e4b2a2bd03b4a8450f1ae03bdb826e4cf67e7e348fd99d6cd697d",
+  "title": "Footnote 24 (Eq. 5.63) horizon-area band probabilities in (s*/4, s*/2]"
+}

@@ -1,0 +1,69 @@
+{
+  "cert_id": "C04",
+  "data": {
+    "direct_fourier_crosscheck_s10": {
+      "K": 40,
+      "clausen_M6_hi": "-0.002609993579",
+      "clausen_M6_lo": "-0.002609993580",
+      "fourier_hi": "-0.00248528",
+      "fourier_lo": "-0.00273529",
+      "overlap_verified": true,
+      "s": [
+        10,
+        1
+      ],
+      "strictly_below_leading_term": true
+    },
+    "nested_monotonicity_verified": true,
+    "samples": [
+      {
+        "M1_width_dec": "0.00123638288884",
+        "M6_hi": "-0.36357302429871",
+        "M6_lo": "-0.36357302546051",
+        "M6_width_dec": "0.0000000011618085",
+        "N_eff_floor": 1,
+        "s": 1,
+        "uv_match_abs_err_dec": "0.636426975701"
+      },
+      {
+        "M1_width_dec": "0.00000890615099",
+        "M6_hi": "-0.12674489154509",
+        "M6_lo": "-0.12674489154510",
+        "M6_width_dec": "0.0000000000000081",
+        "N_eff_floor": 1,
+        "s": 2,
+        "uv_match_abs_err_dec": "0.001744891545"
+      },
+      {
+        "M1_width_dec": "0.00000001428009",
+        "M6_hi": "-0.01534811788086",
+        "M6_lo": "-0.01534811788086",
+        "M6_width_dec": "0.0000000000000000",
+        "N_eff_floor": 3,
+        "s": 5,
+        "uv_match_abs_err_dec": "0.000681451214"
+      },
+      {
+        "M1_width_dec": "0.00000000011122",
+        "M6_hi": "-0.00260999357916",
+        "M6_lo": "-0.00260999357916",
+        "M6_width_dec": "0.0000000000000000",
+        "N_eff_floor": 7,
+        "s": 10,
+        "uv_match_abs_err_dec": "0.000017136436"
+      },
+      {
+        "M1_width_dec": "0.00000000000000",
+        "M6_hi": "-0.00000491202857",
+        "M6_lo": "-0.00000491202857",
+        "M6_width_dec": "0.0000000000000000",
+        "N_eff_floor": 76,
+        "s": 100,
+        "uv_match_abs_err_dec": "0.000000002484"
+      }
+    ]
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "e905754acc527f0eee5e0f8ab98745c27862e5eb4ae2272a5d0ba64c8bdb7fa5",
+  "title": "Non-asymptotic Clausen-Bernoulli two-sided bounds for Im A(s), Fourier check, and UV matching"
+}

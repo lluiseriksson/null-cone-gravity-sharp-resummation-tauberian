@@ -1,0 +1,68 @@
+{
+  "cert_id": "C09",
+  "data": {
+    "amgm_exact_factor": [
+      256,
+      27
+    ],
+    "comparisons": [
+      {
+        "C": [
+          1,
+          10
+        ],
+        "improvement_4th_power_lo": "1.2020",
+        "optimal_const_4th_hi": "6.157216",
+        "suboptimal_const_lo": "1.649393"
+      },
+      {
+        "C": [
+          1,
+          2
+        ],
+        "improvement_4th_power_lo": "10.5672",
+        "optimal_const_4th_hi": "30.786083",
+        "suboptimal_const_lo": "4.246969"
+      },
+      {
+        "C": [
+          1,
+          1
+        ],
+        "improvement_4th_power_lo": "51.2219",
+        "optimal_const_4th_hi": "61.572166",
+        "suboptimal_const_lo": "7.493939"
+      },
+      {
+        "C": [
+          2,
+          1
+        ],
+        "improvement_4th_power_lo": "310.8801",
+        "optimal_const_4th_hi": "123.144332",
+        "suboptimal_const_lo": "13.987878"
+      },
+      {
+        "C": [
+          10,
+          1
+        ],
+        "improvement_4th_power_lo": "30704.0294",
+        "optimal_const_4th_hi": "615.721661",
+        "suboptimal_const_lo": "65.939394"
+      },
+      {
+        "C": [
+          100,
+          1
+        ],
+        "improvement_4th_power_lo": "29061733.2457",
+        "optimal_const_4th_hi": "6157.216618",
+        "suboptimal_const_lo": "650.393940"
+      }
+    ]
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "4c01072ab9651caefcb19a3ab73522779a93ae7f7fa9def678baf9f58688a7b1",
+  "title": "Sharp optimal Appendix D.3 focusing entropy constant vs Eq. (D.46b)"
+}

@@ -1,0 +1,31 @@
+{
+  "cert_id": "C12",
+  "data": {
+    "odd_sq_S50_dec": "1.2287007167",
+    "pi2_over_8_hi": "1.2337005501",
+    "pi2_over_8_lo": "1.2337005501",
+    "symmetric_Lambda5": {
+      "Lambda": [
+        5,
+        1
+      ],
+      "delta_hi_dec": "0.000002040948",
+      "geom_factor": [
+        4,
+        1
+      ],
+      "raychaudhuri_rel_err_hi_dec": "0.000004081900",
+      "uL": [
+        1,
+        1
+      ],
+      "uR": [
+        1,
+        1
+      ]
+    }
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "720d21c53ee64920875b03c0d95631910f23fd39da642722383f1198d141606e",
+  "title": "Raychaudhuri area-fluctuation correlator UV bound and exact uL=uR series check"
+}

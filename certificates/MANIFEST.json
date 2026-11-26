@@ -1,0 +1,103 @@
+{
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "cert_id": "C01",
+      "file": "C01.json",
+      "sha256": "27d922a3ae3e2363e1aab6d397f0298f946e24876b581cdc44412d218736cea4",
+      "title": "Exact Bernoulli numbers B_2..B_20 and Clausen-Bernoulli series coefficients"
+    },
+    {
+      "cert_id": "C02",
+      "file": "C02.json",
+      "sha256": "8fd09f7a174648cd90a6790cf9bf0928a007bf5dc2249797e1afcad43035cb9f",
+      "title": "Certified exact rational brackets for pi, ln2, e, gamma_E, sqrt5, and N_eff(s)/s"
+    },
+    {
+      "cert_id": "C03",
+      "file": "C03.json",
+      "sha256": "fef34582b2f0a6fa193e0121937e0c7a9c21923902153515293d8841518c9abd",
+      "title": "Exact real-part higher-loop collapse (s >= 1/pi) and periodic Planckian cusps"
+    },
+    {
+      "cert_id": "C04",
+      "file": "C04.json",
+      "sha256": "e905754acc527f0eee5e0f8ab98745c27862e5eb4ae2272a5d0ba64c8bdb7fa5",
+      "title": "Non-asymptotic Clausen-Bernoulli two-sided bounds for Im A(s), Fourier check, and UV matching"
+    },
+    {
+      "cert_id": "C05",
+      "file": "C05.json",
+      "sha256": "3149b940ff3963c8fe25670bef50993be2760d1dc4d2e50cad7ad6f1043280d5",
+      "title": "Exact all-moments Beta(alpha,1) Tauberian law and Footnote 23 p=2 recovery"
+    },
+    {
+      "cert_id": "C06",
+      "file": "C06.json",
+      "sha256": "134fe8b15120a7589572f36cfa68044429c5e6b630d89ca1253e9c495d2e2b41",
+      "title": "Golden-ratio universal clock-variance ceiling Var_infty(U) <= phi^{-5}"
+    },
+    {
+      "cert_id": "C07",
+      "file": "C07.json",
+      "sha256": "a44112f829f0b2f152bbf6f9ce1cd97e9ef7d70f830b9364db6058c2a49c5578",
+      "title": "Discrete Stieltjes all-moments identity and finite-ell entropy envelope"
+    },
+    {
+      "cert_id": "C08",
+      "file": "C08.json",
+      "sha256": "dac00467b697026e8c93db0cb62809aa2dafd3cbcb9b55068981a9bec4ce6795",
+      "title": "Exact one-loop pure-gravity audit and 4D matter-content Sign-Barrier catalog"
+    },
+    {
+      "cert_id": "C09",
+      "file": "C09.json",
+      "sha256": "4c01072ab9651caefcb19a3ab73522779a93ae7f7fa9def678baf9f58688a7b1",
+      "title": "Sharp optimal Appendix D.3 focusing entropy constant vs Eq. (D.46b)"
+    },
+    {
+      "cert_id": "C10",
+      "file": "C10.json",
+      "sha256": "7b6a99932567522cf06cc389f67fdae5f186de6f3e5c22b255aa09cef3603597",
+      "title": "Strictly sharpened Appendix D.3 symplectic-area focusing bound"
+    },
+    {
+      "cert_id": "C11",
+      "file": "C11.json",
+      "sha256": "9bc0e631402d48b8b28a9ba1f2af99548a127ae3436dc680fdb401a87a9acfb7",
+      "title": "Two-sided shear correlator exact exponential UV-cutoff error bounds (Eq. 5.76)"
+    },
+    {
+      "cert_id": "C12",
+      "file": "C12.json",
+      "sha256": "720d21c53ee64920875b03c0d95631910f23fd39da642722383f1198d141606e",
+      "title": "Raychaudhuri area-fluctuation correlator UV bound and exact uL=uR series check"
+    },
+    {
+      "cert_id": "C13",
+      "file": "C13.json",
+      "sha256": "35d0a31ca92e4b2a2bd03b4a8450f1ae03bdb826e4cf67e7e348fd99d6cd697d",
+      "title": "Footnote 24 (Eq. 5.63) horizon-area band probabilities in (s*/4, s*/2]"
+    },
+    {
+      "cert_id": "C14",
+      "file": "C14.json",
+      "sha256": "d87e2e796251a5591285fa4ba67970f9157b4b80e7291f358c3790da9975509b",
+      "title": "Generalized (a,b)-moment kernel and Beta(alpha,1) moment-ratio invariants"
+    },
+    {
+      "cert_id": "C15",
+      "file": "C15.json",
+      "sha256": "3dafad00cc5073c9d3c11e89faf8e81e389435ab7e84ccaf9fbf0fb5195698f0",
+      "title": "Exact crossover scales of Re A(s): first cusp, minimum, and exact zeros"
+    },
+    {
+      "cert_id": "C16",
+      "file": "C16.json",
+      "sha256": "93d5b3f2255110af31cff29eae16f948f4b4ff50458290a408c6a49637ee446c",
+      "title": "Self-referential AST zero-float and exact-arithmetic security audit"
+    }
+  ],
+  "manifest_sha256": "a5a73d2478822f9ffab17f64562d2f48e2a20d07eda725628e070b098eacbaba",
+  "protocol": "NULL-CONE-QG-SHARP-1.0"
+}

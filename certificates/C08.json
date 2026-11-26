@@ -1,0 +1,188 @@
+{
+  "cert_id": "C08",
+  "data": {
+    "einstein_maxwell": {
+      "admissible_power_law": true,
+      "alpha": [
+        244,
+        45
+      ],
+      "c_mass": [
+        199,
+        90
+      ],
+      "c_mass_dec": "2.21111111",
+      "nS": 0,
+      "nV": 1,
+      "nW": 0,
+      "q": [
+        244,
+        289
+      ],
+      "q_dec": "0.84429065",
+      "var_u": [
+        247050,
+        13948007
+      ],
+      "var_u_dec": "0.01771220",
+      "x2": [
+        122,
+        167
+      ],
+      "x2_dec": "0.73053892"
+    },
+    "pure_e8_ym_nV248_fail": {
+      "admissible_power_law": false,
+      "alpha": [
+        -989,
+        15
+      ],
+      "c_mass": [
+        -502,
+        15
+      ],
+      "c_mass_dec": "-33.46666667",
+      "nS": 0,
+      "nV": 248,
+      "nW": 0
+    },
+    "pure_eym_nV19_boundary_pass": {
+      "admissible_power_law": true,
+      "alpha": [
+        2,
+        9
+      ],
+      "c_mass": [
+        -7,
+        18
+      ],
+      "c_mass_dec": "-0.38888889",
+      "nS": 0,
+      "nV": 19,
+      "nW": 0,
+      "q": [
+        2,
+        11
+      ],
+      "q_dec": "0.18181818",
+      "var_u": [
+        81,
+        1210
+      ],
+      "var_u_dec": "0.06694214",
+      "x2": [
+        1,
+        10
+      ],
+      "x2_dec": "0.10000000"
+    },
+    "pure_eym_nV20_boundary_fail": {
+      "admissible_power_law": false,
+      "alpha": [
+        -1,
+        15
+      ],
+      "c_mass": [
+        -8,
+        15
+      ],
+      "c_mass_dec": "-0.53333334",
+      "nS": 0,
+      "nV": 20,
+      "nW": 0
+    },
+    "pure_gravity": {
+      "admissible_power_law": true,
+      "alpha": [
+        257,
+        45
+      ],
+      "c_mass": [
+        106,
+        45
+      ],
+      "c_mass_dec": "2.35555555",
+      "nS": 0,
+      "nV": 0,
+      "nW": 0,
+      "q": [
+        257,
+        302
+      ],
+      "q_dec": "0.85099337",
+      "var_u": [
+        520425,
+        31647788
+      ],
+      "var_u_dec": "0.01644427",
+      "x2": [
+        257,
+        347
+      ],
+      "x2_dec": "0.74063400"
+    },
+    "pure_so10_ym_nV45_fail": {
+      "admissible_power_law": false,
+      "alpha": [
+        -328,
+        45
+      ],
+      "c_mass": [
+        -373,
+        90
+      ],
+      "c_mass_dec": "-4.14444445",
+      "nS": 0,
+      "nV": 45,
+      "nW": 0
+    },
+    "pure_su5_ym_nV24_fail": {
+      "admissible_power_law": false,
+      "alpha": [
+        -11,
+        9
+      ],
+      "c_mass": [
+        -10,
+        9
+      ],
+      "c_mass_dec": "-1.11111112",
+      "nS": 0,
+      "nV": 24,
+      "nW": 0
+    },
+    "standard_model_massless": {
+      "admissible_power_law": true,
+      "alpha": [
+        49,
+        12
+      ],
+      "c_mass": [
+        37,
+        24
+      ],
+      "c_mass_dec": "1.54166666",
+      "nS": 4,
+      "nV": 12,
+      "nW": 45,
+      "q": [
+        49,
+        61
+      ],
+      "q_dec": "0.80327868",
+      "var_u": [
+        7056,
+        271633
+      ],
+      "var_u_dec": "0.02597622",
+      "x2": [
+        49,
+        73
+      ],
+      "x2_dec": "0.67123287"
+    }
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "dac00467b697026e8c93db0cb62809aa2dafd3cbcb9b55068981a9bec4ce6795",
+  "title": "Exact one-loop pure-gravity audit and 4D matter-content Sign-Barrier catalog"
+}

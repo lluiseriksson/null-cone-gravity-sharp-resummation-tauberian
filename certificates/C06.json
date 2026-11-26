@@ -1,0 +1,17 @@
+{
+  "cert_id": "C06",
+  "data": {
+    "fib_convergent_max_dec": "0.0901699437",
+    "phi_m5_hi": "0.090169943749",
+    "phi_m5_lo": "0.090169943749",
+    "pure_gravity_var": [
+      520425,
+      31647788
+    ],
+    "pure_gravity_var_dec": "0.0164442772",
+    "tested_count": 21
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "134fe8b15120a7589572f36cfa68044429c5e6b630d89ca1253e9c495d2e2b41",
+  "title": "Golden-ratio universal clock-variance ceiling Var_infty(U) <= phi^{-5}"
+}

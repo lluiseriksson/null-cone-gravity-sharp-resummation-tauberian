@@ -1,0 +1,70 @@
+{
+  "cert_id": "C05",
+  "data": {
+    "footnote23_x2": [
+      257,
+      347
+    ],
+    "moments": [
+      {
+        "mu_p": [
+          257,
+          302
+        ],
+        "mu_p_dec": "0.8509933774",
+        "p": 1
+      },
+      {
+        "mu_p": [
+          257,
+          347
+        ],
+        "mu_p_dec": "0.7406340057",
+        "p": 2
+      },
+      {
+        "mu_p": [
+          257,
+          392
+        ],
+        "mu_p_dec": "0.6556122448",
+        "p": 3
+      },
+      {
+        "mu_p": [
+          257,
+          437
+        ],
+        "mu_p_dec": "0.5881006864",
+        "p": 4
+      },
+      {
+        "mu_p": [
+          257,
+          482
+        ],
+        "mu_p_dec": "0.5331950207",
+        "p": 5
+      },
+      {
+        "mu_p": [
+          257,
+          707
+        ],
+        "mu_p_dec": "0.3635077793",
+        "p": 10
+      }
+    ],
+    "pure_gravity_alpha": [
+      257,
+      45
+    ],
+    "pure_gravity_q": [
+      257,
+      302
+    ]
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "3149b940ff3963c8fe25670bef50993be2760d1dc4d2e50cad7ad6f1043280d5",
+  "title": "Exact all-moments Beta(alpha,1) Tauberian law and Footnote 23 p=2 recovery"
+}

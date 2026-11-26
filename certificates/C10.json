@@ -1,0 +1,59 @@
+{
+  "cert_id": "C10",
+  "data": {
+    "all_strictly_sharper": true,
+    "samples": [
+      {
+        "R": 1,
+        "chandrasekaran_lo": "2.718281",
+        "guaranteed_saving_lo": "1.718281",
+        "sharp_hi": "1.000000"
+      },
+      {
+        "R": 2,
+        "chandrasekaran_lo": "4.602451",
+        "guaranteed_saving_lo": "2.602451",
+        "sharp_hi": "2.000000"
+      },
+      {
+        "R": 3,
+        "chandrasekaran_lo": "5.704619",
+        "guaranteed_saving_lo": "2.718281",
+        "sharp_hi": "2.986337"
+      },
+      {
+        "R": 5,
+        "chandrasekaran_lo": "7.093187",
+        "guaranteed_saving_lo": "2.718281",
+        "sharp_hi": "4.374905"
+      },
+      {
+        "R": 10,
+        "chandrasekaran_lo": "8.977357",
+        "guaranteed_saving_lo": "2.718281",
+        "sharp_hi": "6.259075"
+      },
+      {
+        "R": 100,
+        "chandrasekaran_lo": "15.236432",
+        "guaranteed_saving_lo": "2.718281",
+        "sharp_hi": "12.518150"
+      },
+      {
+        "R": 10000,
+        "chandrasekaran_lo": "27.754582",
+        "guaranteed_saving_lo": "2.718281",
+        "sharp_hi": "25.036300"
+      },
+      {
+        "R": 100000000,
+        "chandrasekaran_lo": "52.790883",
+        "guaranteed_saving_lo": "2.718281",
+        "sharp_hi": "50.072601"
+      }
+    ]
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "7b6a99932567522cf06cc389f67fdae5f186de6f3e5c22b255aa09cef3603597",
+  "title": "Strictly sharpened Appendix D.3 symplectic-area focusing bound"
+}

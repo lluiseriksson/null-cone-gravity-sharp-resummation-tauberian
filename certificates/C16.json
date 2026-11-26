@@ -1,0 +1,11 @@
+{
+  "cert_id": "C16",
+  "data": {
+    "file": "verify_paper103.py",
+    "passed": true,
+    "violations": []
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "93d5b3f2255110af31cff29eae16f948f4b4ff50458290a408c6a49637ee446c",
+  "title": "Self-referential AST zero-float and exact-arithmetic security audit"
+}

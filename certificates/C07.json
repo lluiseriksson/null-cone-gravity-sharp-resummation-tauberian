@@ -1,0 +1,22 @@
+{
+  "cert_id": "C07",
+  "data": {
+    "alpha": [
+      257,
+      45
+    ],
+    "discrete_levels": 25,
+    "lower_remainder_dec": "-2.07810489",
+    "passed": true,
+    "stieltjes_orders_verified": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_remainder_dec": "2.35775783"
+  },
+  "protocol": "NULL-CONE-QG-SHARP-1.0",
+  "sha256": "a44112f829f0b2f152bbf6f9ce1cd97e9ef7d70f830b9364db6058c2a49c5578",
+  "title": "Discrete Stieltjes all-moments identity and finite-ell entropy envelope"
+}
